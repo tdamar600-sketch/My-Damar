@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Damar</string>
+    <string name="tagline">Barang Kurasi &amp; Jasa Desain Terpadu</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_cart">Keranjang</string>
+    <string name="nav_orders">Pesanan</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_seller">Mitra</string>
+    <string name="escrow_badge">Proteksi Escrow My Damar</string>
+</resources>
